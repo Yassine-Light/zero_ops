@@ -5,13 +5,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: | 
+        run: | 
         gcc src/main.c -o program
         ./program backend
   frontend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: | 
+        run: | 
         gcc src/main.c -o program
         ./program frontend
