@@ -1,8 +1,11 @@
 name: apah
-on: [push, pull_request]
-  branch: main
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 jobs:
-  apah:
+  main:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
