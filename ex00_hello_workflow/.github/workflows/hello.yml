@@ -1,4 +1,4 @@
-name: hello apah
+name: Hello ZeroOps
 on: [push]
 jobs:
   hello:
